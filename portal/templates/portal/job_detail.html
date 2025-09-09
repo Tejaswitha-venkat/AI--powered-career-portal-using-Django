@@ -1,0 +1,16 @@
+{% extends 'portal/base.html' %}
+{% load static %}
+
+{% block title %}{{ job.title }} - Details{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>{{ job.title }}</h2>
+    <p><strong>Company:</strong> {{ job.company }}</p>
+    <p><strong>Description:</strong> {{ job.description }}</p>
+    <p><strong>Location:</strong> {{ job.location }}</p>
+    <p><strong>Posted on:</strong> {{ job.posted_date }}</p>
+
+    <a href="{% url 'job_list' %}">Back to Job Listings</a>
+</div>
+{% endblock %}

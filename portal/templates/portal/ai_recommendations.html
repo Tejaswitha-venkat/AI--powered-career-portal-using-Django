@@ -1,0 +1,20 @@
+{% extends 'portal/base.html' %}
+{% load static %}
+
+{% block title %}AI Job Recommendations{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>AI-Generated Job Recommendations</h1>
+    <h2>AI Recommended Jobs</h2>
+    <ul>
+        {% for job in recommended_jobs %}
+        <li>
+            <a href="{% url 'job_detail' job.pk %}">{{ job.title }}</a> at {{ job.company }}
+        </li>
+        {% empty %}
+            <li>No recommendations available at this time.</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}
