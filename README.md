@@ -1,50 +1,220 @@
-# Career Portal
+AI-Powered Career Portal using Django
 
-This is an AI-powered career portal project built using Django. The application allows users to browse job postings, upload resumes, and receive AI-generated job recommendations.
+An intelligent career platform built using Django that helps users discover relevant job opportunities, upload and analyze resumes using AI, and get job recommendations based on their skills and experience.
+This portal can be used by students, job seekers, recruiters, and training institutions.
 
-## Features
+🚀 Features
+👤 User Features
 
-- Job listing and detail views
-- Resume upload functionality
-- AI-powered job recommendations
-- Admin interface for managing job postings and user data
+User registration & login
 
-## Installation
+Upload resumes in PDF/DOCX
 
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   ```
+AI-powered resume parsing (skills, experience, education extraction)
 
-2. Navigate to the project directory:
-   ```
-   cd career-portal
-   ```
+Resume-Job matching score
 
-3. Install the required packages:
-   ```
-   pip install -r requirements.txt
-   ```
+Personalized job recommendations
 
-4. Apply migrations:
-   ```
-   python manage.py migrate
-   ```
+Browse & apply for jobs
 
-5. Run the development server:
-   ```
-   python manage.py runserver
-   ```
+Track applications on dashboard
 
-## Usage
+🧑‍💼 Recruiter Features
 
-- Access the application at `http://127.0.0.1:8000/`.
-- Use the admin interface to manage job postings by navigating to `http://127.0.0.1:8000/admin/`.
+Recruiter login
 
-## Contributing
+Post new jobs
 
-Contributions are welcome! Please open an issue or submit a pull request for any improvements or features.
+Manage applicants
 
-## License
+View candidate scoring / matching
 
-This project is licensed under the MIT License.
+🤖 AI / ML Features
+
+NLP-based resume extraction
+
+Skill detection & categorization
+
+Job description similarity matching
+
+ML/LLM-based recommendation engine
+
+🏗️ Project Structure
+AI-powered-career-portal-using-Django/
+│
+├── career_portal/           # Django project settings
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+│
+├── users/                   # User management (register, login)
+│   ├── models.py
+│   ├── views.py
+│   └── forms.py
+│
+├── jobs/                    # Job posting & application
+│   ├── models.py
+│   ├── views.py
+│   ├── recommender.py       # AI recommendation logic
+│   └── utils.py
+│
+├── resumes/                 # Resume upload & AI parsing
+│   ├── ai_parser.py         # NLP Resume parser
+│   ├── extract.py
+│   ├── models.py
+│   └── views.py
+│
+├── templates/               # HTML files
+│
+├── static/                  # CSS, JS, images
+│
+├── media/                   # Uploaded resumes
+│
+├── requirements.txt
+├── manage.py
+└── README.md
+
+⚙️ Installation & Setup
+1️⃣ Clone the Repository
+git clone https://github.com/Tejaswitha-venkat/AI--powered-career-portal-using-Django.git
+cd AI--powered-career-portal-using-Django
+
+2️⃣ Create & Activate Virtual Environment
+python -m venv env
+source env/bin/activate   # On Windows: env\Scripts\activate
+
+3️⃣ Install Dependencies
+pip install -r requirements.txt
+
+4️⃣ Run Database Migrations
+python manage.py makemigrations
+python manage.py migrate
+
+5️⃣ Create Superuser
+python manage.py createsuperuser
+
+6️⃣ Run the Server
+python manage.py runserver
+
+
+Visit:
+👉 http://127.0.0.1:8000/
+
+🧠 AI / NLP Components
+Resume Parser (NLP)
+
+The AI module extracts:
+
+Skills
+
+Experience duration
+
+Education
+
+Bio summary
+
+Certifications
+
+Possible libraries used:
+
+spaCy
+
+NLTK
+
+PyPDF2 / pdfminer
+
+OpenAI / HuggingFace LLM (optional)
+
+Job Recommendation Engine
+
+Uses:
+
+TF-IDF Job-Resume similarity
+
+Keywords matching
+
+Skill-experience weight scoring
+
+📊 Database Design
+Users Table
+
+Username
+
+Email
+
+Role (job seeker / recruiter)
+
+Resume link
+
+Skills
+
+Jobs Table
+
+Job title
+
+Description
+
+Required skills
+
+Recruiter
+
+Applications Table
+
+Candidate
+
+Job
+
+Score
+
+Status
+
+🧪 Sample Workflows
+🔹 1. Job Seeker Flow
+
+Register/Login
+
+Upload resume
+
+AI parses and extracts skills
+
+System suggests recommended jobs
+
+User applies for jobs
+
+Tracking via dashboard
+
+🔹 2. Recruiter Flow
+
+Login
+
+Post new job
+
+Receive applicants
+
+View AI scores / matches
+
+📦 Requirements
+
+Example (modify to match your repo):
+
+Django==4.2
+spacy
+scikit-learn
+numpy
+pandas
+pdfminer.six
+python-docx
+
+
+🤝 Contributing
+
+Pull requests are welcome!
+
+📜 License
+
+MIT License 
+
+
+
+If you want, I can also:
